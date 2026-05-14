@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ignacio</h1>
 <h3 align="center">I am a Software Analyst and Developer from Uruguay, focusing on Backend Systems, Database Management, and Full-Stack Applications.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=TU_USUARIO_DE_GITHUB&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=ignacio-gonzalez1999&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /> </p>
 
 - 🔭 I’m currently working at **St Consultores** (since October 2022).
 
